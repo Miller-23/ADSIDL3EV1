@@ -1,6 +1,6 @@
 html{
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    background:linear-gradient(135deg,white, green);
+    background:linear-gradient(135deg,rgb(187, 90, 90), rgb(175, 185, 175));
 }
 body{
     max-width: 1200px;
