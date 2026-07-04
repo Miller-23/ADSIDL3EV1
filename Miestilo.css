@@ -1,0 +1,64 @@
+html{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background:linear-gradient(135deg,white, green);
+}
+body{
+    max-width: 1200px;
+    margin:30px auto;
+    padding:30px ;
+    border-radius: 20;
+    border:none;
+    box-shadow: 0 15ox 40px black;
+}
+h1{
+    font-size: 50px;
+    text-align: center;
+    color: green;
+    text-shadow: 3xp 3xp 10xp rgb(247,203,127);
+}
+h2{
+    font-size: 30px;
+    color: rgb(228,77,38);
+    border-left: 6xp solid rgb(228,77,38);
+    padding-left: 10px;
+
+}
+p,li{
+    font-size:21px;
+    line-height: 1.5;
+    text-align: justify;
+    color:black
+}
+img{
+    display: block;
+    margin:20px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px;
+}
+iframe{
+    display:block;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px;
+    animation: aparecer 1s ease-in-out
+}
+a{
+    color:bisque
+
+}
+h1:hover{
+    transform: scale(1.05);
+}
+img:hover{
+    transform: scale(1.03)rotate();
+}
+a:hover{
+    color: rgb(251, 197, 184);
+    text-decoration: underline;
+}
+@keyframes aparecer{
+    from{
+        opacity:1;
+        transition: translateY(0);;
+    }
+}
